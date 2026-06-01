@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    @apply text-[#3d2b1f] bg-[#fdf8f0] font-sans;
+  }
+
+  body {
+    @apply min-h-screen relative m-0 p-0;
+  }
+}
